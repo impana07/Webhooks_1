@@ -7,7 +7,7 @@ def mul(a,b):
   return a*b
 class TestCalculation(unittest, TestCases):
   def test_add(self):
-    self.asserEquals(add(30,20),50)
+    self.asserEquals(add(40,20),60)
   def test_sub(self):
     self.asserEquals(sub(60,20),40)
   def test_mul(self):
