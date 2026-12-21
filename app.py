@@ -7,14 +7,14 @@ def mul(a,b):
   return a*b
 class TestCalculation(unittest, TestCases):
   def test_add(self):
-    self.asserEquals(add(50,20),70)
+    self.asserEquals(add(30,20),50)
   def test_sub(self):
     self.asserEquals(sub(60,20),40)
   def test_mul(self):
     self.asserEquals(mul(5,4),20)
   if __name__ = "__main__":
     print("Student Calculator Application")
-    print("Addition:",add(30,79))
+    print("Addition:",add(20,30))
     print("Subtraction:",subtract(20,10))
     print("Multiplication:",multiply(5,4))
     print("\n Executing Automated Tests...\n")
