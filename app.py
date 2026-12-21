@@ -9,7 +9,7 @@ class TestCalculation(unittest, TestCases):
   def test_add(self):
     self.asserEquals(add(40,20),60)
   def test_sub(self):
-    self.asserEquals(sub(60,20),40)
+    self.asserEquals(sub(60,30),30)
   def test_mul(self):
     self.asserEquals(mul(5,4),20)
   if __name__ = "__main__":
